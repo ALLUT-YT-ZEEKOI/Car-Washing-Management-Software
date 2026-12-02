@@ -1,4 +1,29 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10231f"><title>Bayline | Studio overview</title><link rel="stylesheet" href="styles.css"><script src="icons.js" defer></script><script src="app.js" defer></script></head>
-<body><header><div class="bar"><a class="brand" href="#overview" aria-label="Bayline overview"><svg viewBox="0 0 40 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.7" stroke-linecap="round"><path d="M4 23l9-13c3-4 7-4 10-1l2 2M10 28l11-15c3-4 7-3 9 0M20 28l13-18"/></g></svg>Bayline</a><nav aria-label="Main navigation" id="nav"></nav><div class="profile"><span class="avatar">AS</span><span class="profiletext"><b>Ameen S.</b><small>Studio admin</small></span></div><button id="menu" aria-label="Open navigation" aria-controls="nav" aria-expanded="false"></button></div></header>
-<main id="main"></main><dialog id="dialog" aria-labelledby="modal-title"><div id="dialog-content"></div></dialog><div role="status" id="toast"></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Bayline car wash studio: bookings, wash queue, live bays, payments, customers and reports.">
+  <title>Bayline | Studio overview</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="icons.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#overview" aria-label="Bayline overview">
+        <svg viewBox="0 0 40 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.7" stroke-linecap="round"><path d="M4 23l9-13c3-4 7-4 10-1l2 2M10 28l11-15c3-4 7-3 9 0M20 28l13-18"/></g></svg>Bayline
+      </a>
+      <nav class="mainnav" aria-label="Main navigation" id="nav"></nav>
+      <div class="profile"><span class="avatar">AS</span><span class="profiletext"><b>Ameen S.</b><small>Studio admin</small></span></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <nav class="tabbar" id="tabbar" aria-label="Quick navigation"></nav>
+  <dialog id="dialog" aria-labelledby="modal-title"><div id="dialog-content"></div></dialog>
+  <div role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>
